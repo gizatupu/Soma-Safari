@@ -1,0 +1,8 @@
+node_modules/
+android/build/
+android/app/assets/www/
+android/SomaSafari.apk
+android/SomaSafari.apk.idsig
+server.log
+.agent_tmp/
+.DS_Store

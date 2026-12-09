@@ -1,0 +1,13 @@
+{
+  "name": "soma-safari",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Soma Safari — a gamified CBC learning app for Grades 2–6 in Kenya",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}
